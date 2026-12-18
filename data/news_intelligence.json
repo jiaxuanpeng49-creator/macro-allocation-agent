@@ -1,41 +1,48 @@
 {
-  "as_of_date": "2026-12-17",
-  "fetched_at": "2026-12-17T05:42:41.298620+00:00",
+  "as_of_date": "2026-12-18",
+  "fetched_at": "2026-12-18T05:10:01.443111+00:00",
   "provider": "Google News RSS",
   "source_url": "https://news.google.com/",
-  "news_count": 105,
+  "news_count": 104,
   "category_counts": {
-    "AI与科技": 38,
-    "地缘政治与贸易": 6,
-    "宏观经济": 4,
-    "通胀与大宗商品": 27,
-    "货币政策": 9,
-    "增长与就业": 14,
-    "市场与地缘": 7
+    "AI与科技": 42,
+    "企业盈利与资本开支": 2,
+    "地缘政治与贸易": 1,
+    "增长与就业": 15,
+    "通胀与大宗商品": 20,
+    "宏观经济": 5,
+    "货币政策": 10,
+    "市场与地缘": 9
   },
   "topic_scores": {
-    "AI与科技": -0.075,
-    "地缘政治与贸易": 0.25,
-    "增长与就业": -0.118,
+    "AI与科技": 0.029,
+    "企业盈利与资本开支": 0.0,
+    "地缘政治与贸易": 0.333,
+    "增长与就业": -0.25,
     "宏观经济": 0.0,
     "市场与地缘": 0.0,
-    "货币政策": -0.714,
-    "通胀与大宗商品": -0.016
+    "货币政策": -0.491,
+    "通胀与大宗商品": 0.03
   },
   "topic_asset_impacts": {
     "AI与科技": {
-      "债券": -0.016,
-      "股票": -0.202,
-      "黄金": -0.008
+      "债券": 0.0,
+      "股票": -0.043,
+      "黄金": 0.13
+    },
+    "企业盈利与资本开支": {
+      "债券": 0.0,
+      "股票": 0.0,
+      "黄金": 0.0
     },
     "地缘政治与贸易": {
-      "债券": 0.75,
-      "股票": -0.75,
-      "黄金": 0.75
+      "债券": 1.0,
+      "股票": -1.0,
+      "黄金": 1.0
     },
     "增长与就业": {
-      "债券": 0.353,
-      "股票": -0.706,
+      "债券": 0.75,
+      "股票": -1.5,
       "黄金": 0.0
     },
     "宏观经济": {
@@ -49,54 +56,57 @@
       "黄金": 0.0
     },
     "货币政策": {
-      "债券": -0.857,
-      "股票": -0.786,
-      "黄金": -0.5
+      "债券": -0.737,
+      "股票": -0.368,
+      "黄金": -0.368
     },
     "通胀与大宗商品": {
-      "债券": 0.07,
-      "股票": -0.07,
-      "黄金": -0.047
+      "债券": -0.015,
+      "股票": -0.194,
+      "黄金": 0.299
     }
   },
   "asset_impact": {
-    "股票": -0.33,
-    "债券": 0.01,
-    "黄金": -0.02
+    "股票": -0.4,
+    "债券": 0.08,
+    "黄金": 0.08
   },
   "cycle_impact": {
-    "growth": -0.17,
-    "inflation": 0.0,
+    "growth": -0.2,
+    "inflation": 0.02,
     "interpretation": "增长信号中性；通胀信号中性"
   },
-  "bubble_pressure": 0.0,
+  "bubble_pressure": 0.03,
   "bubble_summary": "当日新闻尚未显著改变泡沫判断。",
-  "bubble_drivers": [],
-  "summary": "本次聚合 105 条新闻，主导主题为“AI与科技”；增长信号中性，通胀信号中性。",
+  "bubble_drivers": [
+    "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
+    "BlackRock sees slower U.S. growth as AI investment boom matures - The Center Square"
+  ],
+  "summary": "本次聚合 104 条新闻，主导主题为“AI与科技”；增长信号中性，通胀信号中性。",
   "articles": [
     {
-      "title": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-16T22:29:18+00:00",
+      "title": "Gold Forecast: Gold Loses $3500 as Tariff Fears and Inflation Revive Rate Concerns - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODB3cUpwRmVIYWhGRUhCbVdhejZGaXF3MHB4OHpSNEdsU24yeGxLSWNzdDAyNDZrak5UdkxBOXVDM3QxVkcySzk4WmpvU2lpekRLT3RFT2VFRXA3d1FwMWRsTU1OWURJS29BVTV2STFsaW90LTU1LWpfRzBqVXk1dVdjY1FodUdkeVIyY0g4eTd1empYRlVzeEl1UEMzLXZRWENTWlYyb2paa0dMN0JsX0tkY0hoNU9pR25VNGlBbUlGQ0Nsa2c?oc=5",
+      "source": "Forex.com",
+      "published_at": "2026-12-17T21:02:56+00:00",
       "query_theme": "市场与地缘",
-      "category": "地缘政治与贸易",
+      "category": "通胀与大宗商品",
       "asset_impact": {
-        "股票": -2,
-        "债券": 2,
+        "股票": -1,
+        "债券": -1,
         "黄金": 2
       },
-      "growth_impact": -2,
-      "inflation_impact": 0,
+      "growth_impact": -1,
+      "inflation_impact": 1,
       "bubble_impact": 0,
-      "impact_summary": "对股票利空；增长影响 -2，通胀影响 +0",
-      "relevance_score": 9
+      "impact_summary": "对黄金利多；增长影响 -1，通胀影响 +1",
+      "relevance_score": 7
     },
     {
-      "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-      "source": "Crypto Briefing",
-      "published_at": "2026-12-16T16:48:36+00:00",
+      "title": "FEDERAL RESERVE BANK OF CLEVELAND PRESIDENT ON ECONOMY AND RATE HIKES - News 5 Cleveland WEWS",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSVJQUlBVRlAwZmhHZ1hCVVEyYjRYdTBKRHVncWR1VFFqMmtHamlYUndEZFlzVDF4cHJYSEZ2MXhwQTdTTlUtVFNBR1hsTVlUcEN2WFE2Uk5NRjZGQ3BVaFN0SFNpV0lBallrQ2RrMk9JYjRJNVFzaXl6SzJVMF9iYUtpRmphdHBqTUNqNlJHc3ppWjlzT21TYVBTOWllYjNRR19reU5yaE43Nkx6NThZN1h4OWQ4Z3pwRmpQMHBFemZJeDBHUFMzeFIybjFWMVdXVXY3VTR3?oc=5",
+      "source": "News 5 Cleveland WEWS",
+      "published_at": "2026-12-16T20:37:55+00:00",
       "query_theme": "宏观经济",
       "category": "货币政策",
       "asset_impact": {
@@ -129,46 +139,190 @@
       "relevance_score": 7
     },
     {
-      "title": "Fed's Bowman Warns AI Investment Risks Could Trigger Stock Market Correction, Says Fed Should Watch Impact Of 50 Basis Points Of Tightening - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXpLTzEzQ2NCcFc0VXVkNV9mUlpzcE9GeU40bFBTUDlNWnFwNkVPZG1wVmx3OGo3b2ctbW9FVkFIZmJPZGxLSjB4a19KVi1Ea3B3alFoelJCS0ljOHRtR0c1U2tCa3RsLTJxWEdIc09rdDdKMFBaR3Azb0N6b2VQZC1SX3JnYlB5dndKQmpSZll1M2Q0dWE4aUtFbUQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-16T15:49:23+00:00",
+      "title": "One-in-three chance of recession in 2027 - AFR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMW90RkVwWm5EczlGeURXVnZWMnktSWdVRlgtU195WmpSbTIwc2xScERZMDM1Y3BPZVppNWQ0QXlLaEZIaWFlVXVqdjdZYzMweWlKeEFwY0JONXFzU2RMUzk3b3VrbU8wbldsTzFRc1hjdzlIUWFTQ1dLQTl6WGl2REJDdGNmNDZkOEUxTG5vV2syYk9rSHc?oc=5",
+      "source": "AFR",
+      "published_at": "2026-12-18T04:28:00+00:00",
+      "query_theme": "宏观经济",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "Cramer Presses Commerce Secretary Lutnick on China Chip Diversion, Export Control Enforcement and Accountability - Senator Kevin Cramer of North Dakota (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbEJOeGRRcGFDWG1ROTRvT1N5NVhDRHFPV2UwVW9jN01zQTNxVFVmTmV0WmZ5dURuVFpCaHQ3cE5xWFBFQkQ3MksxUE9RTjJfQXlOMEhCU2YtOWRzVmx3eTBRMmQtUm9tZWlKcXVfX3JMM21SR0pXbXBTU0lYYXBjRFFZSFI5VlcxbjNvekZVVy1VczFhR2pJcVNQMnJLallWdXAzekVGb1pmd1U0eTZzRnRSRFd0LTEtb3BXQzV6ZHdGM0lSZlc4elQ0UlIwemZiLTVsaTBDNXZqNDN1SEFKSEVBa1NTLUhsX2lzbm1waUx5ZTA?oc=5",
+      "source": "Senator Kevin Cramer of North Dakota (.gov)",
+      "published_at": "2026-12-17T22:24:45+00:00",
+      "query_theme": "AI与科技",
+      "category": "地缘政治与贸易",
+      "asset_impact": {
+        "股票": -1,
+        "债券": 1,
+        "黄金": 1
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "2027 Economic Forecast: GDP Growth, Interest Rates And Recession Odds - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTZfa09xSGVHWWYtLUppb3hFT3MtczFzX1U5VW9HYno0RGZ1NlZHQ3FZV2d0TU1RbmZOVjZabVBlX29oa045d010ZUk2RWtKVWZpc3R6UlZua1l4Q3ZPN0tCTGJlSUViQzVhd2JzdzcyWHhpeUdxTkpSZGJmYWhHSjhBcmxfM3VSZmVDLWttZGhrRHNOeTBRNzhYQk9rckJGZHozaU5iVDI4UFFRS1d6V2ZB?oc=5",
+      "source": "Forbes",
+      "published_at": "2026-12-17T22:11:29+00:00",
+      "query_theme": "宏观经济",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "Argentina Enters Recession: How Javier Milei’s Austerity Drive Is Testing His Economic Reset - Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOXZUby1SQjRFSzdFZUxyRkVWc2lpejFRN3llMFBWaEdXYjktelVXcG9TZWFJQ04xb05ORWhoRlpHc05PNXEzN01FVXFQRDBsVi1yTUFFWkt2Z0VzWDUxSlQ3QmlyVDVkbDVwaUVGZWxiTnI5Z01VNU9HcjBBdDBXMWpRN28yemI3RXhRSVlodUpqdHFmMW5CSEwxc3gyamU5OU1SOEdRSzdKZ0s2djNEdzA3QmVaTEo2ZEFjNlM1eURCUEnSAdABQVVfeXFMUFF4c1JqS1V3OHFfQlYzT2xUZFNaNkxHVHV6SFQ5V3FBd3paemFPeGp1RE1rYTFKQ3p6YkhOdzJxQWRFTGV0d09XTzM2cG5FTFkzcmQtaWFYUjM4VDU1RkpmOHhPOW1yTUd5TG0xLVhBSFExNnlMYmJvSVhNYnM5OWE1VjQ2WVZYSjd2dThoalhaaXlhZFNxaFlfS2JNYzZYcEN2NmxyRW5vVFpaOER0ZUFzN1BHU2RRcEptSDZ6aUNaMUJ1VnJEaGIwYThER0VWNQ?oc=5",
+      "source": "Outlook India",
+      "published_at": "2026-12-17T18:25:48+00:00",
+      "query_theme": "宏观经济",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "BlackRock sees slower U.S. growth as AI investment boom matures - The Center Square",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGNGdXQzX0FBN2w2TDZWRTdjVm9zV01JdTFLelB1Q3k0NFQ4dXdSRW1aZmZJNTZTUmVXR2F2YjBhWUxQTlZRdEJiNGhqVnNwRW53aG52SFZUdFlvaGN3OXltak5CTmFXejRqdlU0VFZBazJfR2VNQ2NibTJSaTh2R29qWF9PQV90YjFDNG5xRnFsaG1D?oc=5",
+      "source": "The Center Square",
+      "published_at": "2026-12-17T17:02:00+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
         "股票": -1,
-        "债券": -2,
-        "黄金": -1
+        "债券": 0,
+        "黄金": 1
       },
       "growth_impact": 0,
       "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对债券利空；增长影响 +0，通胀影响 +0",
-      "relevance_score": 7
+      "bubble_impact": 1,
+      "impact_summary": "对股票利空；增长影响 +0，通胀影响 +0",
+      "relevance_score": 6
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-15T18:15:05+00:00",
+      "title": "HealthTech sector spotlight: AI adoption and investment trends - J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZnV4MnhYc3o1b0pUSkR1STlzUG11RVp2TnRXUlAzNjBYR2FhMDBqOUM2c0pFZUVoTzVwYnlhMzlpby16VzRwc1hhNWZxcGRqQUtWcEFiMTNObjhrSnk5VE9sSXlSMkRIeTh6NlJxU0dONzRCZURPNHlEUDBucG1xN0ppY2RfQQ?oc=5",
+      "source": "J.P. Morgan",
+      "published_at": "2026-12-17T15:14:40+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 2,
+        "债券": -1,
+        "黄金": 0
+      },
+      "growth_impact": 1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利多；增长影响 +1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "A controversial recession indicator is flashing - Axios",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
+      "source": "Axios",
+      "published_at": "2026-12-17T12:28:27+00:00",
       "query_theme": "宏观经济",
-      "category": "货币政策",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZ6Q1hsRWc4Ty1GVXhJUFA0TFkwNktiN2cwU2M1Z016aTNqbzM1elhKT0hCLXFrcm9QYlBmbDlKeUFGLUowRU9jMEZjMnNPb2lqRDYxbXdYMkNqRTA3ZjlLalBWV2FQcWRrTno3c1VoZzIzRjA0U19xUWo4eEtvTXRNQ3BBVzl3dTcxaWlCOGxLVlkwSTJDeA?oc=5",
+      "source": "Morningstar",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
       "asset_impact": {
         "股票": -1,
-        "债券": -2,
-        "黄金": -1
+        "债券": 0,
+        "黄金": 1
       },
       "growth_impact": 0,
       "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对债券利空；增长影响 +0，通胀影响 +0",
-      "relevance_score": 7
+      "bubble_impact": 1,
+      "impact_summary": "对股票利空；增长影响 +0，通胀影响 +0",
+      "relevance_score": 6
     },
     {
-      "title": "Argentina enters technical recession as signs of recovery emerge - Buenos Aires Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlVTRlVpQlFZdGtiRXNBT0puOFgzaFJOZnl4OTlpX0xuUDAycHFtUXZIYXNYR2JIVkNvcEtFUFBSM0RFYi1JTWdLWlRCTV9PMm5ET3lILVBCcDhfdWRVdlNVUVQzdDB5bUVuMzNRN1JobjdSTF9GNTdpQml5c05iVGVPRG02T3NQLTFTUWdHakdWSzVFdEYwN1dVQ1R6Tk9ocTZyS0xpc2o2Z9IBrwFBVV95cUxNbW5RcGtFamptaGs0eW1MbWQ0WllIU2hKeHhyT2dLVU5kRW5DcG81eVgydWNqU1FzWEVzUDNZMllsbTF4UzREcGlSdldaWGVqeEs5ZlA3STExbm90M3d3UFpfTjhPaU05RDN4bVp4SGlFNmFsODZWME5NeDJHVUtLOVQya2llTmRTR09UeVhMbWlaQzloN1oyZGx0S0hnVjNGZWVPR0hFWVE5TDR0dkV3?oc=5",
-      "source": "Buenos Aires Times",
-      "published_at": "2026-12-16T20:30:34+00:00",
+      "title": "Argentina enters recession as President Milei faces fresh economic test - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON0pfc1BxUmhZb3ZEZ1Jwa2RhejJCSlRxaW9CSm5qNU9TR0lsNzB4VGxBY3BqVmxvcUxrR0pTMmtINGQ0U3RsR2l3YkJoc2doa0VMNHJlZW9URW1OdnRWWmZzcWZtbjl2bTdaTUtXUXZjSVV3Vk9SNlFDTVRqWXhndUFNb0tTUEJGa1A2aURWVjFqZjRoaEgtU3hEeW53UmVuUWFMRTZKb1NjOEJwU2NLM3ljUDg1MnR6UnBDWVY1UF9rbjhZMHhxMFBsT0ozOTI4eEJ3amFEaHFTcENaNWk0dVRFTVhNNDJL0gHuAUFVX3lxTFBvMjBhbmZ5ZTJQYnk3cERhT3VkUGs3YWh2ZDJmUTE0clRVdzBiMUtxZ2VRb05NRDFqdk1URnZMVjU2VWl3ejNiclJuU3ZYQkltUmh0OEZlcnpwdmZHLS1kV204UHRRMU9NWXBYXzIzNDl3ME94UTc1VWpLRUpNRWJWcHRBOTdsb0E1OXh3NFhON3JLNmZVMlFfNmI4SWUtMDhQdFFjSXZFTGlwNnV0WjVtbTAxNE1IdzhqSWNhaDNTVlN2MWVXT1JWNDk3SG1KZUx0ZGF2VHB6bTdYZzlvZm9PZDVSeU43QTBiWXM4N2c?oc=5",
+      "source": "The Times of India",
+      "published_at": "2026-12-17T07:29:00+00:00",
+      "query_theme": "宏观经济",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "Recession is now official: GDP fell 1.6% in the third quarter - Buenos Aires Herald",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZTNMM3lKbUtiWjF2MXZpWGNkcnVBSG5qeFBVcmpZRTJ6Zjh5YzQ0cXB6cFRHOWhwN0VfNklzNnpQRnAyMFk4djZLVVpyLVdMY3F4Nl9XbUdfODl6WHpLMnZKZUNlNjlyOG1wVnZFaHcyNlFsaFoyRDBMUEtvUFBwZ3EzaUF5N1VjNlN4WWFWaWtJUXNINUJwcEhUUE1sTC16?oc=5",
+      "source": "Buenos Aires Herald",
+      "published_at": "2026-12-16T21:23:58+00:00",
+      "query_theme": "宏观经济",
+      "category": "增长与就业",
+      "asset_impact": {
+        "股票": -2,
+        "债券": 1,
+        "黄金": 0
+      },
+      "growth_impact": -1,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
+      "relevance_score": 6
+    },
+    {
+      "title": "Argentina slips into recession as economy shrinks for second quarter - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTB0WmhSSFIyLXZVR0wwTXVGNWMxWldVWHJyUmMwYjVGWjViZkVubWdNVDhiZE5zR25OLUtxOWxiWUxseFRmVUlvUWdVSmVnanJQX1o3UTctTDRqYUlpblI1dGYxVVV2b3plSjFOa0NrZ0tkZ2pWWXI2Sm5SaE45WFktcW93R1dja2ZBZHJSNXpWT1NaUzZMTkFWbWJkTFJf?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-16T21:03:39+00:00",
       "query_theme": "宏观经济",
       "category": "增长与就业",
       "asset_impact": {
@@ -219,24 +373,6 @@
       "relevance_score": 6
     },
     {
-      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkhZOURIZUNUb1I0eHF5MHM0SDdNVW1UeVhJR240bTlObzYzWHZOLU9lclJISWoySWpKNGxDYVNZeGRuOGpadWdBTktDLVFRNU5EQ3pPU0RuTEFWcExDemZreXZSeDhCNjZqVkJUOHZGc2xQVmlXdlFHa0FjbUQwR1FVTVlLbzhXQlVvVUpFQWZ4dEp0X3JUcHV2bEpsbVlURExqRGlydTdNOHdIc0s4?oc=5",
-      "source": "Morningstar",
-      "published_at": "2026-12-16T15:19:24+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": -2,
-        "债券": 1,
-        "黄金": 0
-      },
-      "growth_impact": -1,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
-      "relevance_score": 6
-    },
-    {
       "title": "Iran’s Economic Crisis Deepens as 60% Wage Hike Fails to Keep Pace with Inflation - Jerusalem Center for Security and Foreign Affairs",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObG1yX2VYaHBUVXdYS2FoNzhTRk0zY09JNWpyckZlX0E3RDZYdVRVdG54QXc5SXY0UFUyWnJ1NHJoVlB0MllXczRXS25ucW04UkJ5b2EyTlMxZFJNYkRBd0JCN2N6Z2Z1UWM5TmRNRFY3dUtNZGw0VHR5NTQ2SlRhQ212cjAwOVZFMUNnckdOWm0wRXhXMUdGQ295eF9GQQ?oc=5",
       "source": "Jerusalem Center for Security and Foreign Affairs",
@@ -255,9 +391,9 @@
       "relevance_score": 6
     },
     {
-      "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade - Bloomberg.com",
+      "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWGo0X3BGdjBNRXF3anNUVlFSTkM4dURZdm5tVVphaC1xRE84dS1ST21iakppa1Jrb2liSldvaWNkZE1DejliekpJM1hoTlVCSlpHM3ZGQTVrNi04RVRCVW5LMzAyOHZuMm56d2Fqb3RrM1dobmlrVnl2T3VzNjIyc1lTcjVRakY2ZHl6RlZKMFNJZ29Fc0JQNTViNnBKRGx4Y0FvMENPZ1RSdVBWRFJhS3NXS28?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published_at": "2026-12-16T05:52:00+00:00",
       "query_theme": "宏观经济",
       "category": "增长与就业",
@@ -273,118 +409,10 @@
       "relevance_score": 6
     },
     {
-      "title": "Goldman Sachs just raised its recession odds, warns the Fed could push the economy over the edge - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVQ2cUUyMmI1bGIzMnB6dmRCaG5zbHE1dXg3MXlOaG0xalBqaDV0d01HX2tvM3ZEOFZLN25nSlJITUxqaDNoWkpfQ2NZWjJjTTNpcDVTUmVrSG8tZ1ZsZHgxOXhiR2ZWbEt2SFBpS2JLejVfcWQzZ1FoM3l3Yl9peDZ5NUMyUlFpTHRKelo5dFJwX2tPcHczY0VlVkhXOFBiaEJmbFRVY2E1MGgtOS05T0FuVkdtaUkydEhDQms3a21KZWZVd3ZyTkM1TVlGRmJxb045Q0tvT1VoMS1TNHZFWWltdHFNams?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-15T13:04:04+00:00",
-      "query_theme": "宏观经济",
-      "category": "货币政策",
-      "asset_impact": {
-        "股票": -2,
-        "债券": 1,
-        "黄金": 0
-      },
-      "growth_impact": -1,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票利空；增长影响 -1，通胀影响 +0",
-      "relevance_score": 6
-    },
-    {
-      "title": "Gold Price Today: Gold Falls 1.94% on December 16, 2026 - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORzU2QTdqY1VfaVpGWjlhVk5ZSHFFRnNTZUhsTVF5LXZpaHNCbkk0QzhVc2dUa0kyc0xrTVdYWUFlZW93bWJIX0xSY3d2cmFvVnQwcVBBcVlNSmVobVNkRHRwd3ItS0hzRUJIaEFaRjhDX01kTkk3RVJoNVUtQjFldHExNmotbGNZUE5rOXFvUkpCZHNSZi05clJPdHNXdG9mdVY4?oc=5",
-      "source": "USA Today",
-      "published_at": "2026-12-16T17:10:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": -2
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对黄金利空；增长影响 +0，通胀影响 +0",
-      "relevance_score": 5
-    },
-    {
-      "title": "Anthropic eyes $17 billion debt for Nvidia chips - ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGlLTzd3WXAzUjV3ZGJmZ2xtWVpvc0JsNERXOEdWWHBKbFhuVHl6UGtnQ2dxVDJBREhXN3I3Z0t2X2owVGRHSzFEY0VtZ1pERld1akFfSFhZRzg0YkwwbXoyTDBRQUdNQS1rVnE2aEZobUVidHBJanRmX0N3NkluZ3cyazFDQVd2Y015WHFGS3BGQWsxZnpTYlNEWFQ2Mi1wWlFCVEtlNEY0YWd3dDVMVlRLdEprcEtXYWxrbVl30gHDAUFVX3lxTFB5RWJVcy1vYkZnZHNIX0ZyWUNHOFVhNWpUNHdranZvbGNKVFd4S1AwUGZUcGZJWkc1QUJ2dm5oRzY4b1NKRUxtZUU4NzFISzl4WWVORzhZUDJ1ajdpbUszV0JGQXl5TFA2YTF3Wi00X1ZROV9kRU92MWdlTTZvSnRuM21hUnpFMXRoNWxqYngzZkRra3lYZko2VmJ4SGxrdFJGa3FoSEFLZVFvT1RUQ3hOSjM2VmxwYkk5dGpDTHVVdUgwbw?oc=5",
-      "source": "ET Enterprise AI",
-      "published_at": "2026-12-17T05:15:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Gold rebounds from two-week low as markets assess Fed rate outlook - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-17T05:11:12+00:00",
-      "query_theme": "市场与地缘",
-      "category": "货币政策",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks - Audacy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1VNOTQxTkZFLXlQZGdueXpQWFN0SzNWeHctMnBqcVo4b2xLbG50MWZpalpCSFk1MTJBMldtOEphTW9zcFZlRnoxajA5QjczZWlheUxXWVdpcTVFWnJUMEZrMFVJVThsNzQ5akVMWHVnRXhqUFgwcEtvS0xPN2Q0djB2TnRYYUE5WjdCWDhOdEVlbEhnby1uXzZLbXNkN3NxVTNBUA?oc=5",
-      "source": "Audacy",
-      "published_at": "2026-12-17T05:06:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "市场与地缘",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "California police recover $200m in stolen Nvidia chips in freeway chase - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelAzRExVcUhWNDlNcjlpLXlJM0hjX0ZUQ3UzUEduRDRLNUVKVlVBZHF3bS1xZ0NlWTNPOWJSZW9ueEpqbFZuY2xURGhuRG5ZWV8zWGdlVWhXQXlLWkJCRlctYTZPSk44ZUhwamExYTR6TjhsRFBFS2RVV2JyYkRneEl0d3c0ODQwQ0hoTEp2NXR4VXAxMEVUc0xSRXZ2TlZwMDBtN05ZQkZRaC0wMllvSkJn0gG3AUFVX3lxTFBDc1Vuc3JzMnNWeV8xdjZCUnVvdlNrQkxFemtKSnVZLVBTd0w4UnhIV0xqTEhJZU01REIxWkNFQU5xQUwxeHE2WmtDQkkzV1MyRlF6d3otcWNSMHRhNlBfazE0VHdkYjNrSm8zMjdvM2p4dDlpdHZnaXM3MGp5aDZaaU9ZRnlvVE52c3I4cDZEUVNfY21IZXRTLWZKa3ZTX05VSk5Uam4yelZfTUNyNFBYb1NhVmh1VQ?oc=5",
-      "source": "Al Jazeera",
-      "published_at": "2026-12-17T05:03:45+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Asian Stocks Set for Gains as US Tech Firms Rally: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+      "title": "Asian Stocks Rise, Yen Holds Gains After BOJ Hike: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
       "source": "Bloomberg.com",
-      "published_at": "2026-12-17T04:57:00+00:00",
+      "published_at": "2026-12-18T04:37:00+00:00",
       "query_theme": "市场与地缘",
       "category": "市场与地缘",
       "asset_impact": {
@@ -399,10 +427,28 @@
       "relevance_score": 3
     },
     {
-      "title": "State Dept. officials warned AI chips were being smuggled to China at ‘industrial-scale’: report - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTEowcEMyaVlzTlNSTTRxSklfU1hzbWpQcnkyeTdaamZSM2htemtZRlJYQ2RuTzlzSTVqbXZUOVJscEJRODR6VkM3dXFpaEN0ejkzd0psWmNTZjJxeXRQRjFQclpaN25GcklEby1od2MyY0lFeVNESG1CVjRTU09jdzdEN0M1TWhxNjQwMTQwWWhsYkdGZmZWLWRDNXpJUnN1SGlkZ21QMUcwTi1VZlpKbkc0ZFZDeWJiOHIyN1kzdlVaQTVQU29BN0Zhbw?oc=5",
-      "source": "New York Post",
-      "published_at": "2026-12-17T04:54:00+00:00",
+      "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHE2LXJmMnVsQzFlNl82WjFWMERrTFNEUlV0X08tTTU4LXFaOWNCOXI1U0dHdDRQc0Y5X3hJQktfU3hyOXFLSkpPai0xVTRVZnIwbVRNYkZOQmVsYkR3aTNzTnI1UmJvTHRQaGp5OUpKSkFQUDIxMTJZVVoxR2xBTndEU0lEWjBaQ0VsaEVESWEtY2RsaFprZ2d4b1VDYVA5aTE1amtOQ1M0UlpVRXBLWg?oc=5",
+      "source": "Audacy",
+      "published_at": "2026-12-18T04:23:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Lutnick lays blame over Nvidia scandal elsewhere as senators demand answers - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFFPZk4teFFWejZrSUE2YjM5N3lHbmdhWFpMazM4VGQwbjFFcWZOLTJMcFJpUVJzekdwZWNlaHJOQk0zMGlkUnRhQnYzaUtDTl83eVJTYlZpMHFHbTNmYkN5WGJnVHFMWkdMUXRGZmxFaFdNUEhFTWZKdWhScFpDdVhoMGZMdEpudmdpVjc1bw?oc=5",
+      "source": "The Washington Post",
+      "published_at": "2026-12-18T04:04:06+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
@@ -417,10 +463,10 @@
       "relevance_score": 3
     },
     {
-      "title": "Oil Price Forecast: Brent and WTI Rally After Gulf Tanker Attacks - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXFaRjZJTUNoYjkzdGM1eWZMUnBiRWtjRE9XQWRJbXlubGlIdzJaMmgxNHlGZVJETDhQVFhVNkREQ3NtS3hoNE5fZWxhMV9yVVdseUlfN3lZN2UyTk9QcnJ5N0ZGNnQta1FHWS1jODJjRUtmUUExWTRzZXlNSk9SM0pUTEFiVWR2MU9jWHJpRWQyeGpiR3RBZENBbjA1c0xmOS1EUUtTWllXdHg3bjJfUEN6d0tHdw?oc=5",
-      "source": "FXEmpire",
-      "published_at": "2026-12-17T04:48:29+00:00",
+      "title": "African Markets Watch Oil Risks And Currency Defenses - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcG9jc2U5RUVfQnFyUVkzR19KNzkzbkVPbnFlVFhIeWxxYk1mWXdJa2lNejRSSTFZT0QwTzYyeUhfMGowU3hDZk9WZFZveHBiTzRDWXkwSGVFdjRkWkZQdnlERTQ3T3ZmNFQ5V01OYmZSWmgzS0pMQm5KeXE4OF9CSERoZ19rQ29aT0E?oc=5",
+      "source": "Finimize",
+      "published_at": "2026-12-18T04:04:06+00:00",
       "query_theme": "市场与地缘",
       "category": "通胀与大宗商品",
       "asset_impact": {
@@ -435,30 +481,12 @@
       "relevance_score": 3
     },
     {
-      "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIyM3hvTWZMUzRLNnk0Qm80UGwzbkVmOEoxMlJCNnd3SVlYUlNxMWRiMGYwMnNYOEVpcTBRSUZoejU0dDVHdFl3bzBPbTdZaTZjRXRUa2QxY2QzWTJfczY1VzVIUlN5YjlLcDZBcVRSXzNWM29sNlVFOXJUOXdMX21BdXYxc3NoakQ3NTE1U01lMXFxeEE?oc=5",
+      "title": "Rich TV: Four stocks to watch heading into 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0pPUWRxLUt0ckFBaU9Mb2x5QmMzbWZKam9XZjVtNndDb25ub19RYXpwOWphdlB3a2NpZDM5ZXNyOHV6d1pFcDlhYzVtWGVSdW9qV05kLWdLMGhCVllVcjNoZFR2WTZKemV0eklVZGtxTlZ0Ri0weGlyVDJEN3diZ1FSbnJmV291djlwaV9wRm1jMXFJ?oc=5",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-17T04:30:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 17, 2026 - Mitrade",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVoydUhYZ1dWUlRUSEJEdlRVWl9zb0M5TldrRjQ4Sm1IWldRSGxtLVpNektldzRqd3JyV1pfM1N1QjVlZlVYaEE0Q1pHTHlMOWhMM05lUFkxdXBXR1B6a29oMkhBTlgwSk55cFdhUXZuQ2k3V1dhWDZERDFVVmdsZlJuWlBKNHhfMFFKalR5eXBkQ1E?oc=5",
-      "source": "Mitrade",
-      "published_at": "2026-12-17T04:00:48+00:00",
+      "published_at": "2026-12-18T04:00:00+00:00",
       "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
+      "category": "市场与地缘",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -471,84 +499,282 @@
       "relevance_score": 3
     },
     {
-      "title": "Unemployment falls but jobs market still weakening - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY2J0QTQtbm8yN1hEdGh1WXgxdUo0ZjVfNXlPQlB6LV9Pd1M4NVVxZmZKLXd6ZzlLTkhCUWVOcGxCTVJQRXdZZkFOWEFNWWpnUnBzUjg0cWtjMjJEbkVwNXZ2bVpzZ3lZS25qd3JfRUd1UWh3U2xBVzZySGlTZHlYRUpSREkxVHhTMkE?oc=5",
-      "source": "Yahoo Finance Australia",
-      "published_at": "2026-12-17T03:53:00+00:00",
-      "query_theme": "宏观经济",
-      "category": "增长与就业",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Japan to see more non-AI earnings growth, banks to recover as BOJ normalizes policy: SocGen - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjlsUGE0XzRLMUtOVGQzVUNLa2NQcmszTGdSZnNNQnQ4eUV3VFhERTU5WXc1ZEhVUGRLMXFxdHRNTzN2MDMxZkx4djBTVVdoVGJMejZYMGdKbnRfR3BrV2N3U3NBdEh6Ym9ZZFlLQVJzaExvdlJQZ1o1NTNmTlczMjlDVXpqUkFsWmZaOUVCdXBYWkV6V1hna2FORUhPUWNxT2hBWXJhQmFYMUJK?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-17T03:24:20+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRW95T2l2ejNha00tX2N1ZkF0RTBPeVdmblVxZVM4czBHVzlIdGdsd0dKWmpfVl9TbXhpNXRKUm1XTXZuS0VCejZoQUx2MHAxdm84ZFhsZk1iZlNPRVpVeUVnUlFHNGt3VGFud19oVEo4M25jRGdNWktnUkIyb2pVanFiR3l1RlhmaVVKUE9pWG5iOFh0WnM0dm9QdThRM215Q2h0S2JR?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-17T03:24:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Gold Price Forecast: XAU/USD remains a ‘sell-on-bounce’ trade - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGh4bUxOMDM2ekZnRFZQTkZhcUh5LWxGalQyYy1nc1RRdDJnRDVfM3lldzdzYmx5eFZ2dmlWVEY1TF9Ea3Q1bmQzQ0FyaEJudFprSmNUZTcyNXdJUEpxWEdyQVBMazFuSFdwTXd6U2Y3dk5KSlprWWQwMWJyME1YTmdfV1J5RWtYYUFyVW1HSjk5blZaSWdwVUFKTkd5U3EtMUM4QU9reVE?oc=5",
-      "source": "FXStreet",
-      "published_at": "2026-12-17T03:14:23+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "title": "Gold set for second weekly fall as Fed rate concerns loom - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-17T03:08:25+00:00",
+      "published_at": "2026-12-18T03:06:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "货币政策",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Australia Outs Itself As The Cockroach In The Gold Kitchen - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXh2YTlRVllSdnlDcXdVV3MwRUFnR1dQSnRPSzdpNDdGaks2YlF5SE5LTlhyMDU2UHRtc3FTRm9lWDg5SVk1bklUUTN4OW1CQTluWUpTdVdyN3hUdXJ4S1UtWTZCWUFNdlpZUllVTTljQjR4OWRrY01hUEkzQm5sblBmbjlQNWdmSWRZNjVRMmJVaE5WU290WmpBbVNHNlpHNTB5UVRVSU10QQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-18T02:53:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "通胀与大宗商品",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-18T02:35:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "South Korea Emerges as New Route for Smuggling U.S. AI Chips to China - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2psS2xkMExqM1FxZnRsTERReFF2Z1hQc1BZbWphT25hckhGc1FDZHV3R3F6bmptSHNxOFA3VjZIUkRnaDc4U0ZjNEhCeERpRnR5MVVleEwzNXpmTmNhbnFqX2xzNGlka0FydHFpTmRNSFZMUUtSWEJDME9pYUxNRlZHUFJoZWt3?oc=5",
+      "source": "조선일보",
+      "published_at": "2026-12-18T02:05:51+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQTNKWTdCM0o4dGVWZjEwUUJpa21YZGRQRjhkOXctUmQ0S2thYnplekZseXRCRjRhOFBEVTFRTHNhMHFFSzFXUlJCSkpEVUt4U19wTEw4YWFjN182dDRKTHcyT0FScjRuMWpxRUpYYm5pcmxCaEJkcWk3ZUFENllieFZyU0pvQkVaNDFmaktFUDd0TmkwRXBVRHlIdHBFUGZvbUN2UzlpTno1ZkFTU3VCU2dsb0VxdDdUOUdxSXB2YnU?oc=5",
+      "source": "WSJ",
+      "published_at": "2026-12-18T01:29:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "通胀与大宗商品",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Cheap Stocks, Nervous Market, Big Opportunity: Where to Put $10,000 Before 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJsdUQtSDgyeFh3azJXa1NmVFBvcFZlaGNFb1BuVkI0dDlkeUFrQVhHVS1nOHpab0lDeW5qX0YzWnNGeGRYWndwMFBkSF9OMjdSSU9ZY2pJaU1aa2JHdlY0M1F2MzRGRnFkcTlXZG1GM1hoT3hZOHRYcmZyd0NYWmFyWVhOcFZfOGNRalQyTDFMVk1Cb0pyTUZKOUE?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-18T01:20:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "市场与地缘",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+      "source": "Reuters",
+      "published_at": "2026-12-18T01:12:46+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Lutnick says US is drafting rule to disable AI chips diverted to China - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5md1pyV0dvbl9PMm5IdXRIMkEtWVFQR0dkb1BJMnhLZEY3NXE0WUxvalpuV3BlZmFrcmxhZGlQZ0MxZDlrSTU3X0ViMzJUaV95a29ZTnVTQzRKRTdoQWlsUmVWSGFGUF9fVXhWUVVOVVN6V0pGUGpydVNwaF8?oc=5",
+      "source": "CASRAI",
+      "published_at": "2026-12-18T01:04:37+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "China, Poland central banks lead purchases of gold even as nations offload reserves - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5",
+      "source": "South China Morning Post",
+      "published_at": "2026-12-18T01:00:09+00:00",
+      "query_theme": "市场与地缘",
+      "category": "货币政策",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Senators Press Commerce Secretary Over China’s Access to AI Chips - 12newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX1VsQlItUkpmZmt2Qy1sT0Q2aHgwb1Q3R2tyTTRGcUdraTgyTUI4RlFfTk16VlRmMzRiTEQ2cnBRNlNHallpcjJRcXlGSHlJSlQyVGdsZXNrTWxrSkVKOWEtbWZQbVVONHlBaVR2eWNWOVNmcDI3QlZKSzJnUUhpOHVuU2tObGxGeklSeXI4WERZemtCOUd3cmdlT3FJTlhyUENHRlRXbXRVTHg3ZW1BMDlqR1A0ZFBaeWdhZzJDZE82V0VNcTJTalYzTG1fTXdYSFlVSE9PVjJyVTNSbE9xajlVeE1DVjA5amlj?oc=5",
+      "source": "12newsnow.com",
+      "published_at": "2026-12-18T00:15:07+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5",
+      "source": "The Guardian",
+      "published_at": "2026-12-18T00:05:55+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Howard Lutnick grilled by Senate over Nvidia AI chips - FOX 35 Orlando",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UQmFCUjlNenUxb29MU2tSM2YtbnlJUlp2UDMzcWQ5OTZ5ODFIZ0J3aGxHUERIMXBRa1ExSExjREFwSEdGQk40aWxmMVZER3dSR3RuRUNjSE1EN0tDa05qZG5wbzdld9IBa0FVX3lxTE5xZDFHUlJyMXA0TlJqX2NzdEZUamE1d0I3QmRTLU1XX3RPYXZfY29OQWktY2Qtblo3dFdVUjY1MzFVWEtJRjJLbGlSX0QtejNUTVFQdEswQUtTc2hQMTBUQVQ2MFFkUEpOX013?oc=5",
+      "source": "FOX 35 Orlando",
+      "published_at": "2026-12-17T23:46:20+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China - PBS",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnp4dlJrbURBNjA0LUtrdDgyaVdRRjRYdU10QTBFbzU1VGI4Q2NYVWxTQmd5WGt3X2xTVW05dFB1QWNlNEl3SHd3M0V3Ry01aDJuRjNtV3BmQVUyb1dlOGVQa1NibVFaVDJSZzJ2VTkyM0hsRl9pd3RBUFMxVlpQQ0lueXVOemNxNjBudFpMVUkyc0MxVEljNjY2UTdrZjdLYjdRbEJsTl92bDFNcVhPZQ?oc=5",
+      "source": "PBS",
+      "published_at": "2026-12-17T23:45:39+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVWZmSFhuTm5WLWs3LTlOY1ZJdVBaZmNfS2hBYXZZbTJyTy1POFBPa1VIQ000VVliZXVSQWhyaFp4NHNUcnZuM0RXRmt1ZkxHUDZ6V0EzbFE1T29RNlNXRmU4N2FyaEQzVmV4UEM5YW9tMjh2b2hKSF9UMUtoVTNtYWRXWnJ2QTgtMlNlT3JRZ1ZtQkVtR2d0dVFNVTVBeHlramRFRlR3cXh5UE5PUXJLaXZqVXlhUlFzdnZ3?oc=5",
+      "source": "PBS",
+      "published_at": "2026-12-17T23:40:52+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Commerce Secretary Howard Lutnick grilled on Capitol Hill about Nvidia AI chips found in China - WUSA9",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWkM5TWYyeE5EeFdNaW9XejBYTFlqeEJFdGp2YjlnRWRvZDhmelpWajNHZmdIN2h4VFhtTC1uR3d0Q2R2Wmt2SkRKRXNlWWVBVEJ2NWFMSE1EMFpnQWg2RWZsZDdTMWpTVzdwSW81TDIzVW9TcE1rYzlYSmRBLWxnMk1ROWxPZ3pKc1hCWjRLVGJyY2F3RkRha3dOX3FhV1QzZFdEaGhYcW5EcF9WaXNjRnR6Rzd0YlJZWV9VakFMZk0xTnctbU5QNEdIMUY2WkdlUF9SWlp1NzhLSk5TUDhLdlZNRmROaVA0SERFY2VrZlliOFdGdzdLNmt4SQ?oc=5",
+      "source": "WUSA9",
+      "published_at": "2026-12-17T23:35:00+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Crude Oil and Nasdaq Outlook: Geopolitical and Cyber Risks in Focus - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOU90b3lfS28yUkNsWU5xM3F2cnlhVVlUQ0M5RW5pcDdwLVNYbGZ4MnlnYVp0blNEYjcteU83S2V5NmVCSzQ4b2ZOdVUtTVB1UklWVkNCODFUNURaOS1FY2Z3bWRDRlpEYzFGeTRNc0FaTXhzWmlOdDA2SHI1VTZhMTkzSFZ6U3ZreDRneW53OU5HZWRhOS16TnZ4N3k2R3ZUQnNsS2haMHI2Qk9aNTM1RS03QU4?oc=5",
+      "source": "www.stonex.com",
+      "published_at": "2026-12-17T23:30:28+00:00",
+      "query_theme": "市场与地缘",
+      "category": "通胀与大宗商品",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -564,7 +790,7 @@
       "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
       "source": "Reuters",
-      "published_at": "2026-12-17T03:06:06+00:00",
+      "published_at": "2026-12-17T23:29:58+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
@@ -579,10 +805,10 @@
       "relevance_score": 3
     },
     {
-      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94OHdPU0lqMWotTHhvMTd4cDJBRmRvREhvUUIwNEFOLXUxSFhhSVhLb0k1d3JVTXk3V2I5Y250WUdkbzR6MEFCLVRLZEVvbFpLc0o3UG9PQ1JVaFYtOVZCWTVpY1BOYWZfWDFBek9vMkNhR1dGNVBzdk5n?oc=5",
-      "source": "The New York Times",
-      "published_at": "2026-12-17T02:54:58+00:00",
+      "title": "Lutnick grilled over Nvidia AI chips reaching China - cbs19.tv",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGpOOWdkaXJPSEZNbFpqMmJGN0JDX1otT0J2c1J6S3JCSkxPRF82b2lJVWd6NmpvZV9IT1pyN0QtS3Uyc3FITzZZM3RBWG1iZVdUODNSR05Sajg0al8wNUI4QWtycG15ODhqSTE1NkpZeXNEZDdncWNsYk5fQVlvR3F5ZkFkSUFsUF9oLVVSNWxjWU56U3RSaUFoWk9SMHZlWVpv?oc=5",
+      "source": "cbs19.tv",
+      "published_at": "2026-12-17T23:17:01+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
@@ -597,11 +823,101 @@
       "relevance_score": 3
     },
     {
-      "title": "The Nasdaq Is in a Correction. 3 Consumer Stocks to Buy and Hold Through the Volatility. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHNBSkpyZ3A5MFlpVkttN19kdUp3SmFWLXEwSGZmbFJfOFVWMDZ6Ny11Q1N0VEJzR1hFRkVzZmJPR25RR2ZYeW5VWU9STnVlVDlIcEFhRUdNSElBeG13RWFvMTNfQXRHYW9Lb084VzRSUURSWGVNdnpTb0V6TE5GNXRDWDhzOHNpTGp3VTlnR19nN2diUEtxNWxHZl9BU3gxY2c?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-17T02:20:00+00:00",
+      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-17T23:01:59+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcGl1X1dybFVOSTBQQ21SY0NQbXp3MjhYY0JVcmpuRTlQUkkyY2doQ2FuOUdMOXA5elNrelNGOURNYnNGQVhjbmY0VTBBNl9ERV9VZE01SGtaeTNQcTlUWngyVDZrZnp2LWxNajhmek8tV0FsQkkxMFRjNFg4VTc1b1JhcEwyNjA2emdGeHU2bkZiWllobnJtMDhaVGRPcHJka01zWVNzX3ZoM0Y4RGhZa2p2Nkx1Zm8?oc=5",
+      "source": "Council on Foreign Relations",
+      "published_at": "2026-12-17T22:58:06+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGwwSGZQeTM3RkFLZ2Y5eDBsNnlRWXIzM0U4MlZucElGaVhNd2FZVFFVTnNpY0xicGFqdmgzZW9yUXhEWmhCYmFGLThUZ3hDMk1sZVp3eFI4eDFWSEVoTGg0RC1kYktLTmlmOG85RjM3X19KMGJxeHV3N043MzI3MFVhU1Q2aFJoNUdDYnhVLWxjWVNMelcwWkMwY0w0Y09lZFlqa3h0WHhaMFFFeXJCRE8xWVdnbGF2ZDVz?oc=5",
+      "source": "Nasdaq",
+      "published_at": "2026-12-17T22:54:00+00:00",
       "query_theme": "市场与地缘",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Stock Market Today, Dec. 17: Apple Rises Amid Micron Deal as Tech Stocks Rebound - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdU5vSW1CenlkWV9GUnd2NjExRFFvbGV2MkE0T1Z0aHVyOGFJeHlwcVZ5cDllckZGbS1JWTVWQWw0bEpZT1p5Z0JncWgzQ2w0QnJFX0g5MzhaaUtjZkNhOTRWQXR4YTFKV2YtVkVNa3BWUTM1ekhfM2JOY0JLNGNkYWh4YnBOWlVhUmYydzQtZ1NWU2Qwc0hYNWdidlZrWGJKMEdPbGJtR2dmUlVvZG9PZW1UWEZTdk1wdUNwdU52MFlVb0t3Q0tLNkZjYkMyajFyVmtnOQ?oc=5",
+      "source": "The Motley Fool",
+      "published_at": "2026-12-17T22:47:28+00:00",
+      "query_theme": "市场与地缘",
+      "category": "市场与地缘",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Senators grill Howard Lutnick over Nvidia AI chips reaching China - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEU0dWRzTUlsNXREZHhON1Q4ZkR1M3Z5RUFMRkEyeEdXRFRnNG9aamw3cE1nV0tiWWd2RW1qVW9GMDdLNFVpcnIwNzVWY09TNk5QUC1nS2p1Mmd6UjNpWjgxVGZIZF9QWlB2ZktNZHpjUGhpdUt6OURLdllQcHFIUElhQkg1dmMxTzlTSTNhX293bUN1enlITWRHU3h0TTI2N2J2Xw?oc=5",
+      "source": "CBS News",
+      "published_at": "2026-12-17T22:34:00+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Oregon’s creative economy contributes $7.1 billion to GDP - Jefferson Public Radio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb3o1TEdZUWJIeXI1emxyQUZzejEyaDFmdXQ3QXJVSS1Qak53MTVILXlPb0YxOWhpbFlZYXFRUWp4MWdOdFJIeFRNeTVXQXhWUV9YVVotUnZSZVg2d2k3YUtrc0U3Y3hpWWp2Yl9FRUhmcjVjTkNMMlJ4OWpSYzVKQjEwZlBBaThhLWhDcnlDOUdEbU03Sjdyb2NuMzNLR3RiZkE?oc=5",
+      "source": "Jefferson Public Radio",
+      "published_at": "2026-12-17T22:30:00+00:00",
+      "query_theme": "宏观经济",
       "category": "增长与就业",
       "asset_impact": {
         "股票": 0,
@@ -615,10 +931,10 @@
       "relevance_score": 3
     },
     {
-      "title": "SpaceX Taps Broadcom to Develop Custom AI Chips, Seeking to Reduce Nvidia Reliance - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqZjVDUFk3ZUdXS1MycEFfVERBeHc2VjhsR0pVR01hSmJCMFdBOFQwWEsxN0Z5S0ptQ2l3Wlk3bkNPRDhGbTFCTnFGb2l2dVJ6c0JtSGYxaV9vZDBUY3FBRlloUmVOZ1lfY0RmMFJnUllKVWNM?oc=5",
-      "source": "Businesskorea",
-      "published_at": "2026-12-17T02:13:06+00:00",
+      "title": "Nvidia scandal: Commerce Secretary Howard Lutnick grilled over AI chips in China - FOX 5 New York",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXeS1hVHhqVUlna3VlS2dCemFLcENVMEcyWjNZY3RmRUNBaG0yNTF6a01JVk5YWEpnUE1ZUkFKZlZTNkZROVBaYUlGUEdjRFhIWE0xSk5DeEZrdkhuR3fSAWNBVV95cUxQLVlqSEQ4UDFFVU5MeEpqY0kzRVNHeG5fN1plZTY2ZF8xY05ZNlRCdExFdlAzam9EakxRZWxyczlwWEtuZXNQVDhFYU9wamdVVzJzZ0Z6QXNER1doSG90bWQxTEE?oc=5",
+      "source": "FOX 5 New York",
+      "published_at": "2026-12-17T22:23:35+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
@@ -633,138 +949,66 @@
       "relevance_score": 3
     },
     {
-      "title": "Commodity Corner: Oil extends gains on supply concerns; gold price steadies - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSk1jd1BEVzJSbFR4eVU0VUNMSzVieXJST2hmX3hzdHhBaTc4emUzUWY1cVp4eHJqeHBRNnNDR1dLTG9rTWJZSGhvZlRPZXJPWm9mSmdwcklWTnd3S2V6YW5BSTBqcXZOWDZvazdjQVE0TEFvc2lBeFVsbkRhMUlSTzEzQm5CSUhhdWg0akJDQTJNX1FhQk9jcHpZaGRab0ZIM2hScFZaRE9iRFRnX2Z0QThwdjNLclN3cjMyZzRyanotWFU1RTFkdzJ4Z3BwTnpERFE?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-17T02:03:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanJ4ajFfM1kxX1RQVzl0OFdlRnBsUzVDamY3U1B1UnFTYUktYVZMM0hlMG5ZVnFmaTE2Ymlxb2lhRGhhNVpJQ0MzcUxiaXUwUVoxU2JWSU9pTGN0eW1QdUxOVm5JYm40YnBMemdzSDlHa1NUXzdvbnBFUDJWakl0dUdQT0JtRmFaWEtCeFl5UHpfaGl5U3d0T3dPWnBlQS1sVDVNMkFjRVZsbExRQmU5VWpKbDI5blRya0NVcnBfWi1nQQ?oc=5",
-      "source": "Benzinga",
-      "published_at": "2026-12-17T01:49:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Is the gold bull market returning? UBS Group analysis - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2JMd200MnlRWnh0bDFxZVhBaWFRLXA3RW9HYUxJbHBDWjBEUlYwakpWTmc4ZWt3THd1elh0eWpsZEI5eEZOWG9yNFVkNGpoSl96Mlo3T1VfWE5qYjcwNHZOc21vSUV5MG95UGJyRnd3dENKUVpkdm5xYWF5aTJFX2lhaFlyN3ZCV0tUOVRYbDRsbnN4bi0xOGpEclJmTy0x?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-17T01:48:31+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "A 65-Year-Old Retiree Has $250,000 in Gold. Her Fund Charges $1,000 a Year, and Over Gold’s Last 20 Years a Cheaper Fund Would Have Left Her $86,000 More - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbUxDUDFETDRJQ01xMjByNUZGNVBPM05vdWN1cEVhaTRMUFMxNnhuWm14SkxWUlVma3g1enhLTF82SkNNRi05TFZJVmU5djBid3B4OUtKNHBNNG1uZHBVZHdLZHJzSE1SNU1rMmlQVUM2eVhGQ1hqeUI4amJ4OS1heGFyUzdrV3JBaHB1SDBqVmFXZnVhclRF?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-17T01:41:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "US cable warned $1.2 billion of smuggled AI chips and hardware had reached China - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcU9WYWU0VnI0V1otN1pwNjFyYXdWMm9MZERkel9OSllOUko2VmdMYmZXUGtocElCMjRhd1J4VHNBQTlSTHJoOW1mV0FBNF9ObkU1a2tsSGltOF9fZDIycGQwZDdSWEwza3V2R3ZkTUVycnlwX3JzNDlkeGtaTkI3V3RObzBlSjczQld3TUFJd1p0S1VudGJVaGtCX0g1aC1nQlBmSm1ISzdGZmg2X3VWSUVHNA?oc=5",
-      "source": "investingLive",
-      "published_at": "2026-12-17T01:39:34+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Oil Rises; Recent Selling Appears Overdone - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmdReFhPUmx3bWkxa3VJSWQxSkZpVWk3WnIzSmtvMkNtOFFXdmVvdXl1NXJmRFVNSFhSWmQyemdhRkVoMmdOODNjanotbXN3dEFWY2E2NUZ4Qnc2M3pvbml2M1lUZ1FyN2ZmTUtKUGMxeDdpRlR0TVNaWndVd0dMWWZWeE1BZnJubXU1eUFoT3U4dkIydi1ZZWRyeTQ1eFE?oc=5",
-      "source": "WSJ",
-      "published_at": "2026-12-17T01:21:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Dallas Fed Survey: Oil Producers Face Mounting Constraints on Growth in 2027 - Hart Energy",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2NNZExUMV9oYTl1cTFZNzVFTFEwWi1ISHF1VjJENld2OXpvdGZVQnFucnVUUVBnX3lRbnp4d0xXWGlCdE5pNklHZ0pTcXR3c2lja2E0M2JCSlhvU2VQSU1yakFoOUpGNm5IMVZuMkNaWG9lT3ZYZTREajVPWGQtUDN0SGdBX0h2dlFCLQ?oc=5",
-      "source": "Hart Energy",
-      "published_at": "2026-12-17T01:04:08+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Bank Stocks End Record 12-Day Slide, but the Bear Market Remains - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzRISjZsQ3VXZDBJcFl1d3ZHZVdESE5LcmF2Qk9OZHVOU1FqOVlpV2V2NkQzSVVESG5YVEFOeXhxOUVuYUR0cURrY2w1QllOVXhoazU4d1RQdXJmN3IyTTZGb3FiQmh2d0UtVnNmT2lMa0UtTEZkc0JERTFmXzFjY0hGWllqanFuUlBaeUFiSTUwYXBn?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-17T00:30:00+00:00",
+      "title": "Markets soar in broad rally driven by tech stocks - Fox Business",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hS2NMd1lPYlVYRUE0bHdYb2NCZVcwbmluMnBVdnZfeS1BeWJ5M01zdjZLYnBUZ2FNczNqekhWdzhlR3Nvbk02RHVINEJuUzBMazN6TVdZRlkzY3M?oc=5",
+      "source": "Fox Business",
+      "published_at": "2026-12-17T22:08:30+00:00",
       "query_theme": "市场与地缘",
       "category": "市场与地缘",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
+      "source": "PBS",
+      "published_at": "2026-12-17T22:07:50+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "Lutnick shifts blame for failure to limit Nvidia AI chip exports to China - CFO Dive",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORmJJOTN0WFF5em5zSVhVSVdNdkFFdl9lTlAtZU5hOFU3M3ExZVVhS19UWkpwY3R5LXIzOVQxU0RpY0R0dGxBNEllWTlXd2NoWnczYUM3VHl1WTBrcWhyb2prMlZZcUhzQ2ZlSnlLaW4yZnk5SThTQlh4eGdZQ1YxbXMwNDVseGw2ZnlMNjBPNi12R1NNVWIwUzBQR2pRTi13MzhLSWF5ZDRZdw?oc=5",
+      "source": "CFO Dive",
+      "published_at": "2026-12-17T22:05:58+00:00",
+      "query_theme": "AI与科技",
+      "category": "AI与科技",
+      "asset_impact": {
+        "股票": 0,
+        "债券": 0,
+        "黄金": 0
+      },
+      "growth_impact": 0,
+      "inflation_impact": 0,
+      "bubble_impact": 0,
+      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
+      "relevance_score": 3
+    },
+    {
+      "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+      "source": "AP News",
+      "published_at": "2026-12-17T21:46:00+00:00",
+      "query_theme": "市场与地缘",
+      "category": "AI与科技",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -780,7 +1024,7 @@
       "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
       "source": "Bloomberg.com",
-      "published_at": "2026-12-17T00:27:00+00:00",
+      "published_at": "2026-12-17T21:36:41+00:00",
       "query_theme": "市场与地缘",
       "category": "通胀与大宗商品",
       "asset_impact": {
@@ -795,82 +1039,10 @@
       "relevance_score": 3
     },
     {
-      "title": "We want enough bad news to tame inflation, but not enough to derail the economy, says Jim Cramer - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQk5PU2dtUGRnU05ESHZqZEhYMGJxaUhlQnRtdk1ObkpLZWpqV2lfNGFXaE9vSFpMWGFQRDlsel9XaDBaVHlWRDYzZWxLSXhfSl9XTEdESWFId2tqSDBRMEJmYVV4ZHNpdzZGZGhncTlPRzJKTnE2VTBweWs2bWlnZTZ3TUxOVFdmU0lxM3ktYXR3QmRKeU8wYy1BaUx5OGRJTlBpSUg3WV9VX2d6SmM2bkhFVGtZMk9pSW13dnI5VzQ1V3cxMHVISHF6NXBCMGJBSWlz?oc=5",
-      "source": "CNBC",
-      "published_at": "2026-12-17T00:18:34+00:00",
-      "query_theme": "宏观经济",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-17T00:15:25+00:00",
-      "query_theme": "AI与科技",
-      "category": "地缘政治与贸易",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "US stocks rally, powered by tech shares - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-17T00:14:49+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORjRySmZmQ3lKUTl3VEpEQ3hDRkpGUXNhNzZBUEQ2MGlpd3ZLbnhQRU5DT0x6NlQyOTZySHlhYlhNQm4zZlNiZnBLNnp0bjlMVHJteGhVQVR4UzUwUE1SMFRMQXlmaEhPQ0VCaG9sSk12eEp0ZUdQWTlMS0ZRNURYZFVGVm1jZkRfTkJRd1FYMWJpYnJtRVdtSF9nc04xcERnU3hGek1UVUFIZGtPdmFiWEJBUHlNTUhqeHNnaXZ6WFN3V1dxZTY1d05Jdmh6ckhUSzh4bVlwSFFLNlZfQlFKV3pmTkxJSlRhSlpOaHpsWDhIelNSaG5Qak5jTGs?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "query_theme": "市场与地缘",
-      "category": "市场与地缘",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Watch Chip Stocks Lead Market Rebound as Investors Rotate Back Into Tech - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYTN5Tks4dS1NUzM3ai1rOU8yZ1VJUWZ0dDRxTEZKY0p1dGs5MmRLelJrSFVQZV9tbDJvRXc3Rk1abGh0X1J4STl0MEZJWXhsNWFIZF8xa29oaTJvLVpyT2FXVS14aTFHcGhveVZCVmkyM0tDcDJXMFVGX3dvMWc4Zw?oc=5",
+      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
       "source": "Bloomberg.com",
-      "published_at": "2026-12-16T23:57:58+00:00",
+      "published_at": "2026-12-17T21:35:51+00:00",
       "query_theme": "市场与地缘",
       "category": "AI与科技",
       "asset_impact": {
@@ -885,100 +1057,10 @@
       "relevance_score": 3
     },
     {
-      "title": "Trump signals openness to AI cooperation with China after dinner with Xi - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0lOaXM1WHhYalJ2bFVoUFctS3RIX1VZUEx0RmxmbXJSbDJfWHlhb0VlNkhIUGJrbG1TY0ZtUHd4V1dQMWRRd0ZXX3BYWUdEcDI2c001NkktR2cxd0M0U1ZZSkxoQmpzTGN5QUs3Z2N5NDZTc3BpUjhlbkNPOUJQQVp3Z00yNVk1V2MxSjJmbzBEUlNjcTVFaC1wc3MtVDVKckZ0d2xlMXVBdw?oc=5",
-      "source": "PBS",
-      "published_at": "2026-12-16T23:45:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-16T22:58:44+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "US stocks jump with tech; US yields, dollar also rise - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "source": "Reuters",
-      "published_at": "2026-12-16T22:53:11+00:00",
-      "query_theme": "市场与地缘",
-      "category": "市场与地缘",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia. - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVlvcUNoaTI4dU5hSVVQaG5YZTgzMm9Gd0RESW9fRGF4ZTVoY0FwNDlEbEhpMlFZSDVyQjhYRlNUdEhMa3BUTElLMkJtckI5WDM1M2JnZ1o2RHE2S0Q2R1g1VTdnNGp3b3B0NFhvMnNURGJkY1RqWDlrQ3BaZExUOHZPVTM?oc=5",
-      "source": "Barron's",
-      "published_at": "2026-12-16T22:50:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "$200 million in Nvidia chips found inside stolen tractor trailers in the Inland Empire - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOW44T0NRNmhoTmQzLUFROVJXNWRHcEItdzY1QWRLSXpDNWEtRXBmTEtTLV8ycnJ5MWNySmIyaW9xLTFjQ2QwWFBRSGUzYWk5MUZ5a0p2N0RfanBjRG1BbmhMVlM1VXVNR3FCX3BLVGlKRUxlSWhHUzBrVFpxQ183am4xNXNhNjNuaVhBVjV3MA?oc=5",
-      "source": "Los Angeles Times",
-      "published_at": "2026-12-16T22:32:00+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Beyond the AI Trade: Market Leadership, Mega IPOs and Broad Diversification - BNY",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXhEVENEXzhvRlMwTzZ4djFpTzlZZlRQdDR2MFd0Uzl6NG55RjBQN3h6YjRKVTZLWmR2aGJKTGNYNzVONTJ2RkNZR0pfemE3U3B3VEplbXViREVHYThIX0JXNV9Dd0NNcWY4LTduenlmM1RiVjkyNmhyMENobEp2OUg2TFA2NVE2WUFick0wdEsxOVdsV3FpcjJlS0t5aHlzZEVJNTJHMA?oc=5",
-      "source": "BNY",
-      "published_at": "2026-12-16T22:24:24+00:00",
+      "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5",
+      "source": "Bloomberg.com",
+      "published_at": "2026-12-17T21:34:29+00:00",
       "query_theme": "市场与地缘",
       "category": "AI与科技",
       "asset_impact": {
@@ -993,28 +1075,10 @@
       "relevance_score": 3
     },
     {
-      "title": "GDP growth half of forecast as economy keeps underperforming NZCTU - NZCTU",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnl2ZFNiZlI0MHd2QWhzenozb2lzY1ZDS2VsbG9MeXRKMlNRTGh6bndvOGl6Q3hLU2hoYlFBUm9pTFdNT1pXVmZrRy03S1RHQVhJQ0hWcFFfam9LbWpPeEY5RlJNUUFCTEhFVFpVZEpmTWdlQlgwdXdha1E0ck1mNGdxZ2FLWjlGNmc?oc=5",
-      "source": "NZCTU",
-      "published_at": "2026-12-16T22:15:14+00:00",
-      "query_theme": "宏观经济",
-      "category": "增长与就业",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
-      "source": "Kitco",
-      "published_at": "2026-12-16T22:14:12+00:00",
+      "title": "West Point extends Arizona gold zone at depth - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GalFoeWRyQzFJZ0ZsMVJnMzJqWWVuQmpFVC12SWQ0ajN5UmZrSFhPcnU2M01mR3pCOGJjTUIyZHpEVmN4N2plQjVsTERyYTFsLW1ZVXVRQzR3b0tJcFRTaFNZNWNmN0V4YlptcGZVbFM2eU9NNTU5OQ?oc=5",
+      "source": "Mining.com",
+      "published_at": "2026-12-17T21:34:26+00:00",
       "query_theme": "市场与地缘",
       "category": "通胀与大宗商品",
       "asset_impact": {
@@ -1029,12 +1093,12 @@
       "relevance_score": 3
     },
     {
-      "title": "Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWdLclFHZ2c4cHNSTG5Gb2pzM3dyUXJ0dTRfaURrRW1QcUVaeVNOWEJxQmtrRDRmUFhUc3YxVjI4Q1B1M2ZKb3paWExmOGx0dU4tU3VIWVV4V0VrbmI1TlhWQng2eWZkejkxdXk5LWF0RWpkNl9ET1ZWTHFxeGxfeFNMTEVTbURCSF9zNm5WTWkxZWViX3FTYUNhRk5laTA3WGxJOWszQm0?oc=5",
-      "source": "EnergyNow.com",
-      "published_at": "2026-12-16T22:07:35+00:00",
+      "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+      "source": "NBC News",
+      "published_at": "2026-12-17T21:31:22+00:00",
       "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
+      "category": "AI与科技",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -1047,12 +1111,12 @@
       "relevance_score": 3
     },
     {
-      "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR3pBM3F0ZFI2ZGpWc0g0Um9oa2ljdWNOQld5WVVleExTRzhMN3E3Tnl0NTdseUFLaGdmRTYxb2VMSG44bHpUR2VHend6SFJ1ek5WX0pSd2dLWm12ajctMEczd3A1U1VpdF81c3dLY1VsWUhWMHk3Q2F3eHZLQUpycTZpWFBfMEpsSjhzTTJ0ZXBSWktoSjg0RnFuTlQ1OHNNUXJOWDFveklMS01lVjdMSDZkZElIdE11My1aQUlOYllPMk50akRIWEdJV1ZBdVd5UUxvd0xEWWZseGw2NUE?oc=5",
-      "source": "The Motley Fool",
-      "published_at": "2026-12-16T21:55:36+00:00",
-      "query_theme": "市场与地缘",
-      "category": "地缘政治与贸易",
+      "title": "Micron shares fall despite earnings beat as AI investment ramps up - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMm5uZnc4UVB3NTlzck80U1Fna3FoSXRFQmtzVkdFbFpIUVBVMVFtM3FiVWVHdXJDblYzS3dBY05TRlFzT1pGQjVlenBkSTJXT25hYWt4WVhrRHhkQ0FaUGhDb044YUt6bDFIVGwxcm1QaGNpcVhDMkxPNGFMY0JKNE42YTJjZ2t6SVZtQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "published_at": "2026-12-17T21:24:00+00:00",
+      "query_theme": "AI与科技",
+      "category": "企业盈利与资本开支",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -1065,28 +1129,10 @@
       "relevance_score": 3
     },
     {
-      "title": "TSX closes higher as oil price rise offsets gold drop - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
-      "source": "Investing.com",
-      "published_at": "2026-12-16T21:47:41+00:00",
-      "query_theme": "市场与地缘",
-      "category": "通胀与大宗商品",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-16T21:44:00+00:00",
+      "title": "Britt presses Lutnick on China getting a hold of powerful AI chips - Alabama Daily News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0plc3EyOUtqZ2ZBNGh4UER2ZFVTbndiVEFmbWhBN05TRTVkbVczOVR0cTRlZkNtZ2tCLTQtdFY5VWY2VHl1cWpGSjVUaGMwWUQ4LXk5eF9OODVCQUlxUzcwQWlyZVhmTTBFY0VFaDdjbWxGREhhRUwyRGY1N0RSbVpvZS1SdExfYy1jOTFpZUFKcXVCcnc?oc=5",
+      "source": "Alabama Daily News",
+      "published_at": "2026-12-17T21:22:41+00:00",
       "query_theme": "AI与科技",
       "category": "AI与科技",
       "asset_impact": {
@@ -1101,48 +1147,12 @@
       "relevance_score": 3
     },
     {
-      "title": "Nvidia Reportedly Pauses Shipments of Export-Permitted AI Chips to China: who 10 outlets blamed - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWZlTmE4eE9FOXhKczhzSklCb1JBUDYybVZkYy1VMXZiVzJNVUdkNU1scUE1LWk3SWZFa3I5RzRvQ0NFMHotaTZ6UVdnamhnREtMQ2pxLXByNXhySTZQMTBqNzB5bkxVQVVIWUNWd0daXzhlRU1ISFVrUnJ5R3pxOFFOVEdneHJCQjhINUdNSWR5aXVxSGtiSEJSbG9wdXNWQ0EyRDVQcW1sSDR2aG5RUm1uaVZyeHZUckwtLVdqeXFCYVZ0?oc=5",
-      "source": "NewsCord",
-      "published_at": "2026-12-16T21:37:20+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "US stocks rally, powered by tech shares - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
+      "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGVTejUtMGZCQkM3M0NxcFp4WkcyODlKU2tNZ25tazlrWUJnS1JLUFo2c2hxaW1CUk04RHRmbHZQNC11Smc1TFVkY3pRWWNQeWgxbmRDOWtXcXdBVTVzczdYZ1VROVRJNHQ1em1ZN0JTLUVrYVJnUU5VeGk3ZjJ2VnJ4d1ZFNkVJMkhKekt2Sm4yZw?oc=5",
       "source": "Yahoo Finance",
-      "published_at": "2026-12-16T21:24:23+00:00",
+      "published_at": "2026-12-17T21:20:02+00:00",
       "query_theme": "市场与地缘",
       "category": "市场与地缘",
-      "asset_impact": {
-        "股票": 0,
-        "债券": 0,
-        "黄金": 0
-      },
-      "growth_impact": 0,
-      "inflation_impact": 0,
-      "bubble_impact": 0,
-      "impact_summary": "对股票中性；增长影响 +0，通胀影响 +0",
-      "relevance_score": 3
-    },
-    {
-      "title": "Oracle announces completion of AI datacenter campus in Abilene - BigCountryHomepage.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFk3M1dpXy00a3h3QzNBcHR5eENSTmNPbDhyVm5MUmhRWEhyLUFSbGpmLVRGZ1AydExWWVpiZkFnOU1Ga3VYVmZySjNxRWN5RlRzTHh0RVNxX0FTSnIzRzhJWlBVWXliMjM3R0xaOGRMM0RGZ0FLeVpMTUNPVUhZd0ZJX0VkY09SODBqQURjU0hzTTJLM002SFBZTlhpeVFCTkZsZWpR0gGrAUFVX3lxTFBXYW5TM1k5VTVDVC1tRFZHajlVTVN5MFg3QzUzczZNekFKVFh4N3JGUjUyMnR2c0RtTXlwVVh2dlRZNGFiR1owSmp2QUE3dXNnOEVRTXZlQTg1LWtBY0FhMlNqUldIeDlMSHNkUjFhbDlrT3ZJbmx2ZUJzN3lTSy1FTGdQdExZOXhITG01NlBINGJINl9TcHV5VE96NVdaWnMwWnlOV2RlR1dnNA?oc=5",
-      "source": "BigCountryHomepage.com",
-      "published_at": "2026-12-16T21:12:30+00:00",
-      "query_theme": "AI与科技",
-      "category": "AI与科技",
       "asset_impact": {
         "股票": 0,
         "债券": 0,
@@ -1160,8 +1170,8 @@
     "RSS只保存标题、来源、时间和链接；未抓取或复制新闻正文。",
     "突发事件可能在多家媒体重复出现，系统已按标题去重但不能保证完全消除重复。"
   ],
-  "deepseek_analysis": "# 新闻快照研判（2026-12-17 05:42 UTC）\n\n## 总判断\n**中性偏防御，风险资产承压但未失序。** 规则底稿给出股票 -0.33、债券 +0.01、黄金 -0.02，增长 -0.17、通胀 0.0、AI泡沫压力 0.0——即\"AI与科技\"虽占 38/105 条主导主题，但规则层并未判定为泡沫破裂，而是**紧缩预期 + AI资本开支见顶担忧**的组合压制。核心矛盾：**美联储偏鹰（加息/紧缩讨论）与AI投资放缓担忧同时出现，而亚洲科技股当日反弹、油价因袭击上行、黄金自两周低点回升**，多空信号相互抵消，故不宜单边定调。\n\n## 主要新闻簇\n1. **货币政策转鹰（9条，权重最高）**：Williams 指向更多加息并提及AI影响；Bowman 警告AI投资风险或引发股市回调、并称应关注50bp紧缩影响；MarketWatch 两篇质疑加息难快速压通胀、反伤经济；Goldman 上调衰退概率并警告美联储可能\"推经济过悬崖\"。→ 股票负面、债券负面（规则给债券 -2）、黄金负面。\n2. **AI资本开支见顶（38条主导）**：Morningstar 称AI投资今年近乎翻倍、投资者为2027放缓做准备；Anthropic 拟举债170亿美元购Nvidia芯片（杠杆化信号）；芯片走私至中国、加州追回2亿美元被盗芯片。→ 股票负面为主，但当日亚洲科技股领涨、美股创数周最佳，形成**方向对冲**。\n3. **增长走弱（14条）**：BofA 重提\"中国衰退\"风险；阿根廷进入技术性衰退（但现复苏迹象）；法国年末有望增长；澳洲失业率降但就业市场仍弱。→ 股票负面、债券正面，但\"复苏迹象\"部分抵消。\n4. **通胀与大宗（27条）**：中东油价战预示冲突后供应过剩（利空油价、利多债金），但海湾油轮遇袭推动布伦特/WTI反弹（利多油价）；伊朗通胀失控；黄金单日跌1.94%后自两周低点回升。→ **油价方向自相矛盾**，是本期最大抵消项。\n5. **地缘与市场（7+6条）**：亚洲股市上涨、美股反弹；芯片走私与出口管制摩擦升温。\n\n## 股票 / 债券 / 黄金\n- **股票（-0.33，偏空）**：紧缩预期 + AI资本开支放缓 + 中国/阿根廷增长担忧构成压制；但当日科技股反弹、日本非AI盈利增长与银行复苏叙事提供缓冲。**结论：区间震荡偏弱，AI板块波动放大，非单边下跌。**\n- **债券（+0.01，中性）**：增长走弱与油价过剩论利多，但\"加息难压通胀\"与鹰派指引利空，规则净影响近零。**结论：久期方向不明，等待数据确认。**\n- **黄金（-0.02，中性）**：加息预期与美元压制 vs 地缘袭击、伊朗通胀、衰退概率上调支撑；单日大跌后已反弹。**结论：高位震荡，避险与利率拉锯。**\n\n## 经济周期\n规则判定**增长中性偏弱（-0.17）、通胀中性（0.0）**。新闻层面呈现\"**分化式放缓**\"：中国衰退风险、阿根廷技术性衰退、澳洲就业走弱 vs 法国年末回暖、日本非AI盈利扩张。叠加美联储紧缩讨论，指向**晚周期、政策两难**——加息既难快速降通胀又可能伤增长，这正是 Goldman 上调衰退概率的逻辑。通胀端油价多空互抵，暂不构成方向性信号。\n\n## AI泡沫影响\n规则层 **AI泡沫压力 = 0.0**，即未判定为破裂，但新闻簇显示**压力正在积累而非释放**：\n- 支撑\"未破裂\"：AI投资今年近乎翻倍、亚洲科技股领涨、美股创数周最佳、中国模型仅落后美国2–4个月（竞争仍在扩散）。\n- 积累\"脆弱性\"：Bowman 明确警告AI投资风险或触发回调；Morningstar 预警2027放缓；Anthropic 以170亿美元债务购芯片——**融资杠杆化是典型晚周期特征**。\n- **综合**：当前是\"**高投入 + 高杠杆 + 预期见顶**\"的脆弱平衡，而非已破泡沫。若2027放缓预期被数据证实，回调风险将上升；若盈利兑现，则压力缓解。规则未给泡沫分，故不将其作为主导交易逻辑。\n\n## 未来24—72小时观察清单\n1. **美联储官员表态**：Williams/Bowman 后续讲话是否强化\"更多加息\"或\"50bp紧缩\"措辞。\n2. **油价方向**：海湾油轮袭击是否升级 vs 冲突后供应过剩叙事谁占上风——直接决定通胀信号。\n3. **AI资本开支相关消息**：Anthropic 170亿美元债务进展、芯片走私/出口管制后续、2027放缓预期是否被更多机构跟进。\n4. **增长数据**：中国衰退风险相关数据/评论、澳洲就业细节、法国年末增长确认。\n5. **黄金与美元**：黄金能否守住两周低点反弹、加息预期对实际利率的传导。\n6. **亚洲科技股延续性**：当日反弹是情绪修复还是趋势反转。\n\n## 不确定性\n- **规则与新闻方向背离**：规则给股票 -0.33，但当日市场新闻（亚洲科技领涨、美股数周最佳）偏多，短期情绪与中期规则信号不一致。\n- **油价信号自相矛盾**：油价战/供应过剩（利空油）与油轮遇袭（利多油）并存，通胀路径无法定论。\n- **AI泡沫规则分为0**：与 Bowman 回调警告、Morningstar 放缓预警存在张力，泡沫风险可能被规则低估。\n- **样本局限**：仅依据标题与规则底稿，未读正文；105条中大量条目规则影响为0，实际信息密度低于条数。\n- **因果未证**：AI投资与股市回调、加息与衰退均为标题所述观点/相关性，非已证明因果。",
-  "deepseek_analyzed_at": "2026-12-17T05:42:50.353463+00:00",
+  "deepseek_analysis": "# 宏观资产配置研判（2026-12-18 05:10 UTC）\n\n## 总判断\n**中性偏防御，风险资产小幅承压，债券与黄金相对占优但优势有限。** 规则底稿给出股票 −0.4、债券 +0.08、黄金 +0.08，增长 −0.2、通胀 +0.02，AI泡沫压力仅 0.03——即\"AI主题热度高但尚未被判定为系统性泡沫\"。核心矛盾是：**AI资本开支叙事正在从\"加速\"转向\"成熟/降温\"（利空股票、利多债券），而关税与通胀担忧又推升利率预期（利空债券与黄金）**，两股力量方向相反、量级都不大，因此整体呈窄幅震荡而非趋势性行情。\n\n## 主要新闻簇\n- **AI与科技（42条，主导）**：内部明显分化。一侧是\"AI投资热潮成熟→美国增长放缓\"（BlackRock）、\"AI投资降温将压低利率\"（Morningstar）；另一侧是\"AI股反弹带动华尔街与亚洲股市走高\"（Audacy）、\"医疗科技AI采用与投资趋势\"（J.P. Morgan，规则给股票 +2）。**同一主题同时产出利空与利多的规则信号，是本次最大的抵消项。**\n- **增长与就业（15条）**：衰退叙事密集——\"2027年衰退概率三分之一\"（AFR）、\"有争议的衰退指标闪烁\"（Axios）、\"中国衰退风险重回BofA视野\"（Bloomberg）、阿根廷确认进入衰退（GDP −1.6%）。但法国\"衰退后年末将增长\"提供反向平衡。规则统一给股票 −2、债券 +1。\n- **通胀与大宗商品（20条）+ 货币政策（10条）**：关税担忧与通胀回升重燃加息讨论（Forex.com、Cleveland联储主席谈加息、MarketWatch\"加息未必快速压降通胀反伤经济\"）。规则给股票 −1、债券 −2、黄金 −1（加息路径）与黄金 +2（关税/通胀避险）并存。\n- **地缘政治与贸易（1条）**：对华芯片转运与出口管制执法问责（参议员Cramer），规则给股票 −1、债券 +1、黄金 +1。\n- **市场与地缘（9条）**：日本央行加息后日元持稳、亚洲股市上涨（Bloomberg），规则中性。\n\n## 股票 / 债券 / 黄金\n- **股票（−0.4）**：AI资本开支降温 + 全球衰退概率上升 + 芯片出口管制构成压制；AI股反弹与医疗科技投资提供局部支撑。**结论：结构性分化大于方向性下跌，不宜整体加仓也不宜整体减仓。**\n- **债券（+0.08）**：增长走弱与\"AI降温压低利率\"利多，但关税通胀与加息讨论利空，两者几乎对冲。**结论：久期中性，等待增长数据确认。**\n- **黄金（+0.08）**：关税/通胀避险（+2）与加息预期（−1）、\"金价因Fed利率担忧连续第二周下跌\"（Reuters）相互抵消。**结论：短期承压但避险底盘未破，属震荡而非趋势反转。**\n\n## 经济周期\n规则判定增长 −0.2、通胀 +0.02，即**\"增长中性偏弱、通胀中性\"**。新闻层面呈现\"多点衰退信号（美、中、阿根廷）+ 局部复苏（法国）+ AI驱动的增长动能正在成熟\"的组合，指向**周期后段、动能边际放缓**，而非同步衰退。通胀端由关税与伊朗式输入型压力支撑，但缺乏广泛证据，故不构成滞胀判定。\n\n## AI泡沫影响\n规则压力值 0.03，**属\"关注但不预警\"区间**。关键证据是叙事转向：BlackRock与Morningstar均指向AI投资\"成熟/降温\"，这既是股票估值的下行风险，也是债券的利多（利率下行）。同时Nvidia相关出口管制争议（Washington Post、Cramer）把AI主题与地缘政治风险绑定，**意味着AI板块的风险来源正从\"估值\"扩展到\"政策/合规\"**。当前不构成泡沫破裂情景，但需警惕\"资本开支放缓\"被市场重新定价为盈利下修。\n\n## 未来24—72小时观察清单\n1. **Fed官员表态**：Cleveland联储主席\"加息\"言论是否被其他官员跟进或淡化——决定债券与黄金方向。\n2. **关税政策落地细节**：是否从\"担忧\"转为具体税率，直接影响通胀预期与黄金。\n3. **AI资本开支相关数据/指引**：验证\"降温\"是叙事还是事实。\n4. **Nvidia出口管制调查进展**：参议院问责是否升级为政策动作。\n5. **衰退指标后续读数**：Axios所称\"有争议指标\"是否被其他数据交叉验证。\n6. **日本央行加息后的日元与套息交易**：是否引发跨市场波动。\n7. **中国增长数据/政策回应**：BofA\"中国衰退风险\"是否被数据证实。\n\n## 不确定性\n- **规则与新闻的错配**：多条新闻（如黄金、亚洲股市、Nvidia）规则影响为 0，说明底稿未对其定价，实际影响可能被低估。\n- **AI主题内部信号自相矛盾**（+2 与 −1 并存），聚合均值可能掩盖板块内部的剧烈分化。\n- **样本偏差**：104条中42条为AI主题，增长与通胀证据相对稀薄，\"增长中性\"的判断置信度低于AI主题判断。\n- **地缘政治仅1条**，芯片管制的影响可能被样本量低估。\n- 所有结论基于标题与规则底稿，**未读正文，不构成因果证明，也不构成任何个股买卖指令**。",
+  "deepseek_analyzed_at": "2026-12-18T05:10:13.879878+00:00",
   "deepseek_model": "deepseek-chat",
   "deepseek_evidence_count": 24
 }
